@@ -1,5 +1,7 @@
 # 【明日方舟】大厅 Arknights Lobby
 
+<img src="wallpaper/preview.jpg" width="240" align="right" alt="封面">
+
 把明日方舟 PC 客户端的主界面大厅做成 Wallpaper Engine 网页壁纸：大厅背景、助理立绘（静态 / 动态）、大厅 BGM，镜头随鼠标轻微晃动。镜头、立绘位置和背景构图按客户端的数据还原。
 
 **本仓库只有代码，不含任何游戏素材。** 素材由 `export/` 从你自己安装的客户端里导出，只在你自己的电脑上使用。
@@ -11,6 +13,11 @@
 - 立绘大小、动态立绘自带场景的大小可以分开调，也可以联动；按住画面拖动调整立绘位置。
 - 面板里可按职业、首字母筛选干员；搜索自带屏幕键盘（Wallpaper Engine 不把键盘输入传给壁纸），输入拼音首字母或英文名，如 `zxskd`、`skadi`。
 - 镜头视差的开关和强度、只显示人物、面板大小、帧率显示。
+
+## 截图
+![设置面板：设置页和背景音乐页](docs/screenshots/panel.jpg)
+
+面板的「设置」和「背景音乐」两页。为了不在仓库里放官方美术，截图隐藏了壁纸画面和头像；实际使用时面板浮在大厅画面上。
 
 ## 使用
 
@@ -66,6 +73,8 @@ npm run build        # wallpaper/js/src → wallpaper/js/wallpaper.js，并生�
 
 ## English
 The Arknights PC lobby as a Wallpaper Engine web wallpaper: lobby backgrounds with their effects, assistant illustrations (static and animated), the lobby BGM (the game's own audio, seamless intro-to-loop) and mouse parallax. All options are in the wallpaper's own panel: double-click an empty spot on the desktop, or click the top-right button.
+
+Screenshot of the settings panel: [docs/screenshots/panel.jpg](docs/screenshots/panel.jpg) (the wallpaper itself and the avatars are hidden so that no game art is stored here).
 
 **This repository contains code only, no game assets.** To use it:
 1. `pip install -r export/requirements.txt`, then `python export/export.py --client <your Arknights PC client folder>`. This writes `wallpaper/assets/` from your own installation (see [export/README.md](export/README.md)).
