@@ -1,0 +1,12 @@
+{
+  "description": "明日方舟 PC 客户端的主界面大厅：大厅背景、助理立绘（静态 / 动态）、大厅 BGM、鼠标镜头视差。素材由 export/ 从你自己的游戏客户端导出。双击桌面空白处或点右上角按钮打开设置面板。\nThe Arknights PC lobby as a wallpaper; assets are exported from your own game client. Double-click an empty spot or click the top-right button for the settings panel.",
+  "file": "index.html",
+  "general": {
+    "properties": {},
+    "supportsaudioprocessing": false
+  },
+  "preview": "preview.jpg",
+  "title": "【明日方舟】大厅 Arknights Lobby",
+  "type": "web",
+  "visibility": "private"
+}

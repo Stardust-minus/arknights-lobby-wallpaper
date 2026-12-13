@@ -1,0 +1,9 @@
+# exported game assets: never part of the repository (export/ writes them from your own client)
+/wallpaper/assets
+# installed by tools/get_vendor.py (Spine Runtimes License)
+/wallpaper/vendor/pixi-spine.js
+node_modules
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

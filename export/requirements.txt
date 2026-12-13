@@ -1,0 +1,9 @@
+# The versions the export was tested with. Pillow (libwebp) and the texture decoders decide the exact bytes of the
+# exported images; other versions work too, the files may just differ by a few bytes.
+UnityPy==1.25.4
+Pillow==13.0.0
+lz4==4.4.5
+numpy==2.4.6
+texture2ddecoder==1.0.6
+etcpak==0.9.15
+astc-encoder-py==0.1.12
